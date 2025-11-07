@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "994795542805",
+    "project_id": "productinventory-tracker",
+    "storage_bucket": "productinventory-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994795542805:android:de2dd6e63ca1f63d0a711c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUB6NuKAlqfAcKI9NcOAdios_hwQetr2k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
